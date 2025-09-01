@@ -102,7 +102,7 @@ main {
 
   .first-vd-wrapper {
     .first-vd {
-      @apply size-full object-cover md:[object-position:50%_center] [object-position:75%_center];
+      @apply size-full object-cover;   
     }
   }
 
